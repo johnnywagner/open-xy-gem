@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "id": "gem",
+  "name": "Gem",
+  "parameters": [
+    {
+      "id": "cut",
+      "label": "cut",
+      "default": 0.361095,
+      "mapping": {
+        "kind": "enum",
+        "labels": [
+          "trillion 1",
+          "trillion 2",
+          "trillion 3",
+          "trapeze 1",
+          "trapeze 2",
+          "trapeze 3",
+          "emerald 1",
+          "emerald 2",
+          "emerald 3",
+          "penta 1",
+          "penta 2",
+          "penta 3",
+          "hepta 1",
+          "hepta 2",
+          "hepta 3",
+          "octa 1",
+          "octa 2",
+          "octa 3"
+        ]
+      },
+      "display": "enum"
+    },
+    {
+      "id": "polish",
+      "label": "polish",
+      "default": 0.0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "clang",
+      "label": "clang",
+      "default": 0.0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    },
+    {
+      "id": "shine",
+      "label": "shine",
+      "default": 0.0,
+      "mapping": {
+        "kind": "linear",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "display": "percent"
+    }
+  ],
+  "presets": {},
+  "resources": {
+    "voiceBytes": 212,
+    "voiceAlignment": 4,
+    "voiceCapacity": 8,
+    "sharedBytes": 0,
+    "outputPeakQ31": 2147483647,
+    "display": {
+      "stateBytes": 280,
+      "stateAlignment": 8,
+      "paths": 1,
+      "points": 16,
+      "nodes": 63,
+      "texts": 8,
+      "palette": 15,
+      "affine": 1,
+      "countedPaths": 1,
+      "fullCanvas": 1
+    }
+  }
+}

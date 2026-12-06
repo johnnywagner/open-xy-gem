@@ -1,0 +1,89 @@
+<g id="gem_panel">
+  <circle id="gem_palette_0" cx="-100" cy="-100" r="1" fill="#000000" stroke="#000000" stroke-width="0.5"/>
+  <circle id="gem_palette_1" cx="-100" cy="-100" r="1" fill="#191919" stroke="#000000" stroke-width="0.5"/>
+  <circle id="gem_palette_2" cx="-100" cy="-100" r="1" fill="#323232" stroke="#000000" stroke-width="0.5"/>
+  <circle id="gem_palette_3" cx="-100" cy="-100" r="1" fill="#4B4B4B" stroke="#000000" stroke-width="0.5"/>
+  <circle id="gem_palette_4" cx="-100" cy="-100" r="1" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <circle id="gem_palette_5" cx="-100" cy="-100" r="1" fill="#7D7D7D" stroke="#000000" stroke-width="0.5"/>
+  <circle id="gem_palette_6" cx="-100" cy="-100" r="1" fill="#969696" stroke="#000000" stroke-width="0.5"/>
+  <circle id="gem_palette_7" cx="-100" cy="-100" r="1" fill="#AFAFAF" stroke="#000000" stroke-width="0.5"/>
+  <circle id="gem_palette_8" cx="-100" cy="-100" r="1" fill="#CDCDCD" stroke="#000000" stroke-width="0.5"/>
+  <circle id="gem_palette_9" cx="-100" cy="-100" r="1" fill="#FFFFFF" stroke="#000000" stroke-width="0.5"/>
+  <circle id="gem_palette_10" cx="-100" cy="-100" r="1" fill="#000000" stroke="#323232" stroke-width="1.3"/>
+  <circle id="gem_palette_11" cx="-100" cy="-100" r="1" fill="#000000" stroke="#646464" stroke-width="1.3"/>
+  <circle id="gem_palette_12" cx="-100" cy="-100" r="1" fill="#000000" stroke="#969696" stroke-width="1.3"/>
+  <circle id="gem_palette_13" cx="-100" cy="-100" r="1" fill="#000000" stroke="#CDCDCD" stroke-width="1.3"/>
+  <circle id="gem_palette_14" cx="-100" cy="-100" r="1" fill="#000000" stroke="#FFFFFF" stroke-width="1.3"/>
+  <path d="M0 0 L480 0 L480 220 L0 220 Z" fill="#000000"/>
+  <path id="gem_node_0" d="M244 124 L243.696 125.531 L242.828 126.828 L241.531 127.696 L240 128 L238.469 127.696 L237.172 126.828 L236.304 125.531 L236 124 L236.304 122.469 L237.172 121.172 L238.469 120.304 L240 120 L241.531 120.304 L242.828 121.172 L243.696 122.469 Z" fill="none" stroke="#000000" stroke-width="1"/>
+  <path id="gem_node_55" d="M0 0 L60 0 L60 20 L0 20 Z" fill="#000000"/>
+  <path id="gem_node_56" d="M60 0 L120 0 L120 20 L60 20 Z" fill="#323232"/>
+  <path id="gem_node_57" d="M120 0 L180 0 L180 20 L120 20 Z" fill="#4B4B4B"/>
+  <path id="gem_node_58" d="M180 0 L240 0 L240 20 L180 20 Z" fill="#646464"/>
+  <path id="gem_node_59" d="M240 0 L300 0 L300 20 L240 20 Z" fill="#7D7D7D"/>
+  <path id="gem_node_60" d="M300 0 L360 0 L360 20 L300 20 Z" fill="#969696"/>
+  <path id="gem_node_61" d="M360 0 L420 0 L420 20 L360 20 Z" fill="#AFAFAF"/>
+  <path id="gem_node_62" d="M420 0 L480 0 L480 20 L420 20 Z" fill="#CDCDCD"/>
+  <path id="gem_node_1" d="M0 -82 L92 74 L-0.014 21.448 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_2" d="M91.973 74 L-92 74 L-0.014 21.453 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_3" d="M-92 74 L-0.014 -81.977 L-0.014 21.453 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_4" d="M0 0 L1 0 L0 1 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_5" d="M0 0 L1 0 L0 1 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_6" d="M0 0 L1 0 L0 1 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_7" d="M0 0 L1 0 L0 1 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_8" d="M0 0 L1 0 L0 1 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_49" d="M-0.014 -49.81 L63.336 57.642 L-63.364 57.642 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_9" d="M-39.963 -70 L40 -70 L0.018 -15.576 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_10" d="M40 -70 L83.989 69.965 L0.018 8.391 L0.018 -15.576 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_11" d="M83.989 69.965 L-84 70 L0.018 8.391 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_12" d="M-40 -70 L0.018 -15.545 L0.018 8.391 L-84 70 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_13" d="M0 0 L1 0 L0 1 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_14" d="M0 0 L1 0 L0 1 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_15" d="M0 0 L1 0 L0 1 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_16" d="M0 0 L1 0 L0 1 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_50" d="M-24.179 -48.514 L24.215 -48.514 L54.735 48.514 L-54.698 48.514 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_17" d="M-76 -42 L-52 -66 L-35.019 -25.019 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_18" d="M-52 -66 L52 -66 L35.019 -25.019 L10 0 L-10 0 L-35.019 -25.019 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_19" d="M52 -66 L76 -42 L35.019 -25.019 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_20" d="M76 -42 L76 42 L35.019 25.019 L10 0 L35.019 -25.019 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_21" d="M76 42 L52 66 L35.019 25.019 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_22" d="M52 66 L-52 66 L-35.019 25.019 L-10 0 L10 0 L35.019 25.019 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_23" d="M-52 66 L-76 42 L-35.019 25.019 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_24" d="M-76 -42 L-35.019 -25.019 L-10 0 L-35.019 25.019 L-76 42 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_51" d="M-54.514 -33.097 L-43.097 -44.514 L43.097 -44.514 L54.514 -33.097 L54.514 33.097 L43.097 44.514 L-43.097 44.514 L-54.514 33.097 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_25" d="M0.002 -83.999 L79.998 -26.001 L0.027 -0.179 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_26" d="M79.998 -26.001 L49.017 67.949 L0.027 0.31 L0.027 -0.179 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_27" d="M49.017 67.949 L-49 68 L0.027 0.31 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_28" d="M-49 68 L-80 -26 L0.002 -0.214 L0.027 0.31 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_29" d="M0 -84 L0.001 -0.214 L-79.957 -26.031 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_30" d="M0 0 L1 0 L0 1 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_31" d="M0 0 L1 0 L0 1 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_32" d="M0 0 L1 0 L0 1 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_52" d="M0.002 -57.458 L54.672 -17.824 L33.491 46.514 L-33.438 46.514 L-54.629 -17.853 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_33" d="M0 -80 L62 -50 L-0.025 -0.237 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_34" d="M62.006 -49.973 L78 18 L0.604 0.649 L-0.02 0.154 L-0.02 -0.226 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_35" d="M77.969 18.039 L35 72 L0.605 0.65 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_36" d="M34.989 72 L-35 72 L-0.599 0.613 L-0.027 0.159 L0.605 0.65 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_37" d="M-35 72 L-77.993 18.009 L-0.599 0.613 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_38" d="M-77.993 18.009 L-62.012 -49.951 L-0.025 -0.235 L-0.02 0.154 L-0.599 0.613 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_39" d="M-62.012 -49.951 L-0.025 -79.988 L-0.025 -0.235 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_40" d="M0 0 L1 0 L0 1 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_53" d="M-0.025 -56.123 L43.434 -35.077 L54.672 12.802 L24.635 50.514 L-24.646 50.514 L-54.705 12.774 L-43.473 -35.083 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_41" d="M-31 -74 L31 -74 L0.575 -0.575 L0 0 L-0.575 -0.575 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_42" d="M31 -74 L74 -31 L0.575 -0.575 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_43" d="M74 -31 L74 31 L0.575 0.575 L0 0 L0.575 -0.575 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_44" d="M74 31 L31 74 L0.575 0.575 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_45" d="M31 74 L-31 74 L-0.575 0.575 L0 0 L0.575 0.575 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_46" d="M-31 74 L-74 31 L-0.575 0.575 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_47" d="M-74 31 L-74 -31 L-0.575 -0.575 L0 0 L-0.575 0.575 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_48" d="M-31 -74 L-0.575 -0.575 L-74 -31 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <path id="gem_node_54" d="M-22.113 -52.497 L22.097 -52.514 L52.514 -22.097 L52.514 22.097 L22.097 52.514 L-22.097 52.514 L-52.514 22.097 L-52.514 -22.097 Z" fill="#646464" stroke="#000000" stroke-width="0.5"/>
+  <text id="gem_text_0" transform="matrix(1 0 0 1 640 320)" fill="#CBCBCB" font-family="UniversNextPro-Light, Univers Next Pro, Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="10"></text>
+  <text id="gem_text_1" transform="matrix(1 0 0 1 640 320)" fill="#CBCBCB" font-family="UniversNextPro-Light, Univers Next Pro, Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="10"></text>
+  <text id="gem_text_2" transform="matrix(1 0 0 1 640 320)" fill="#000000" font-family="UniversNextPro-Light, Univers Next Pro, Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="10"></text>
+  <text id="gem_text_3" transform="matrix(1 0 0 1 640 320)" fill="#000000" font-family="UniversNextPro-Light, Univers Next Pro, Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="10"></text>
+  <text id="gem_text_4" transform="matrix(1 0 0 1 640 320)" fill="#CBCBCB" font-family="UniversNextPro-Light, Univers Next Pro, Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="20"></text>
+  <text id="gem_text_5" transform="matrix(1 0 0 1 640 320)" fill="#CBCBCB" font-family="UniversNextPro-Light, Univers Next Pro, Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="20"></text>
+  <text id="gem_text_6" transform="matrix(1 0 0 1 640 320)" fill="#000000" font-family="UniversNextPro-Light, Univers Next Pro, Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="20"></text>
+  <text id="gem_text_7" transform="matrix(1 0 0 1 640 320)" fill="#000000" font-family="UniversNextPro-Light, Univers Next Pro, Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="300" font-size="20"></text>
+</g>
